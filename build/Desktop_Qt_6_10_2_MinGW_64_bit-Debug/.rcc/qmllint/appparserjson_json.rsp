@@ -1,0 +1,16 @@
+--bare
+-I
+C:/Users/Public/qtprograms/cppProgram/parserjson/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug
+-I
+C:/Users/Public/qtprograms/cppProgram/parserjson/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/parserjson
+-I
+C:/Users/Public/qtprograms/cppProgram/parserjson/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug
+-I
+C:/Qt/6.10.2/mingw_64/qml
+--resource
+C:/Users/Public/qtprograms/cppProgram/parserjson/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/qmake_parserjson.qrc
+--resource
+C:/Users/Public/qtprograms/cppProgram/parserjson/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/rcc/appparserjson_raw_qml_0.qrc
+C:/Users/Public/qtprograms/cppProgram/parserjson/Main.qml
+--json
+C:/Users/Public/qtprograms/cppProgram/parserjson/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/appparserjson_qmllint.json

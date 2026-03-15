@@ -14,5 +14,6 @@ int main(int argc, char *argv[])
         Qt::QueuedConnection);
     engine.loadFromModule("parserjson", "Main");
 
+
     return app.exec();
 }
