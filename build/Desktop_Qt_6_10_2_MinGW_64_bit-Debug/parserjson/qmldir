@@ -1,0 +1,6 @@
+module parserjson
+typeinfo appparserjson.qmltypes
+prefer :/qt/qml/parserjson/
+Main 254.0 Main.qml
+depends QtQuick
+

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/parserjson">
+    <file alias="qmldir">C:/Users/Public/qtprograms/cppProgram/parserjson/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/parserjson/qmldir</file>
+  </qresource>
+</RCC>
+
